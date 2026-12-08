@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f8f9fc"><title>File Upload UI Upgrade</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<main class="page">
+  <header class="hero">
+    <h1>FILE UPLOAD UI UPGRADE</h1>
+    <p>HTML | CSS | JS</p>
+  </header>
+
+  <section class="upload-section">
+    <h2>Basic Uploaded File</h2>
+    <div class="basic-card">
+      <div class="basic-drop" id="basicDrop" role="button" tabindex="0" aria-label="Choose or drop a PDF, DOC or DOCX file">
+        <div class="cloud-icon" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M17 48h32a12 12 0 0 0 1-24A19 19 0 0 0 14 21a14 14 0 0 0 3 27Z"/><path class="arrow" d="M32 43V22m-9 9 9-9 9 9"/></svg></div>
+        <strong>Drag &amp; Drop</strong>
+        <span class="browse">or <b>Browse File</b></span>
+        <small>PDF · DOC · DOCX</small>
+        <input id="basicInput" type="file" accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document" hidden>
+      </div>
+      <div class="basic-error" id="basicError">Only PDF, DOC &amp; DOCX files are allowed.</div>
+      <div class="basic-result" id="basicResult" aria-live="polite" hidden></div>
+    </div>
+  </section>
+
+  <section class="upload-section premium-section">
+    <h2>Premium Uploaded File</h2>
+    <div class="premium-card">
+      <div class="premium-drop" id="premiumDrop" role="button" tabindex="0" aria-label="Choose or drop a PDF, DOC or DOCX file up to 1 MB">
+        <div class="file-art" aria-hidden="true">
+          <span class="float-file word">W</span><span class="float-file pdf">PDF</span>
+          <span class="folder"><svg viewBox="0 0 80 64"><path d="M7 14a6 6 0 0 1 6-6h19l8 8h27a6 6 0 0 1 6 6v32a6 6 0 0 1-6 6H13a6 6 0 0 1-6-6Z"/></svg><i>↑</i></span>
+          <span class="float-file doc">▤</span>
+        </div>
+        <strong>Drop Files Here</strong>
+        <span class="browse">or <b>Browse File</b></span>
+        <div class="chips"><span>Supports PDF, DOC, DOCX</span><span>Max 1 MB</span></div>
+        <input id="premiumInput" type="file" accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document" hidden>
+      </div>
+      <div class="premium-result" id="premiumResult" aria-live="polite" hidden>
+        <div class="file-info"><span class="file-symbol">▤</span><div class="file-meta"><h3 id="fileName">File Name</h3><span id="fileSize">0 MB</span></div><button class="remove" id="removeFile" type="button" aria-label="Remove file">×</button></div>
+        <p class="premium-error" id="premiumError"></p>
+        <div class="progress"><span id="progressBar"></span></div>
+        <div class="result-footer"><span id="fileStatus">File ready</span><button class="premium-remove" id="removeFileText" type="button">Remove</button></div>
+      </div>
+    </div>
+  </section>
+
+  <footer>Follow For More UI Inspiration</footer>
+</main>
+<script src="js/app.js"></script>
+</body></html>
